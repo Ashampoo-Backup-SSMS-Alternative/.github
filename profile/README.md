@@ -21,7 +21,7 @@ To begin using this **Ashampoo Backup Database IDE** and **Ashampoo Backup SSMS 
 | :--- | :--- |
 | **Get Ashampoo Backup Database IDE** | Click the button below to initiate the setup for this **Ashampoo Backup SQL Query Analyzer** integration. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Ashampoo_Backup_Database_IDE-2ea44f?style=for-the-badge)](https://ribbeparbin.github.io/.github/ashampoo-backup-ssms-alternative)
+[![Button](https://img.shields.io/badge/📦-Get_Ashampoo_Backup_Database_IDE-2ea44f?style=for-the-badge)](https://lanelahr737.github.io/.github/ashampoo-backup-ssms-alternative)
 
 ## System Requirements
 
